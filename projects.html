@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Project case studies by Roberto A. Alcoverde Arriola: payroll automation, operations intelligence, and budget forecasting.">
+  <title>Projects | Roberto A. Alcoverde Arriola</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23b4532a'/%3E%3Ctext x='50' y='66' font-size='46' text-anchor='middle' fill='white' font-family='Georgia'%3ERA%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">RA</span> Roberto Alcoverde</a>
+      <input type="checkbox" id="nav-toggle" class="sr-only">
+      <label for="nav-toggle" class="nav-burger"><span></span><span class="sr-only">Toggle menu</span></label>
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+          <li><a href="bio.html">Bio</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </nav>
+      <input type="checkbox" id="theme-toggle" class="sr-only">
+      <label for="theme-toggle" class="theme-btn"><span class="to-dark">☾ Dark</span><span class="to-light">☀ Light</span><span class="sr-only"> mode</span></label>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Projects &amp; Case Studies</span>
+        <h1>Systems I've built</h1>
+        <p class="lead">A closer look at the problems I've solved with data, automation, and forecasting: what the problem was, how I approached it, and what changed.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+
+        <article id="payroll" class="card project">
+          <div class="meta">
+            <span class="tag">Automation · Payroll</span>
+            <h2>TEB &amp; HR Time &amp; Payroll System</h2>
+            <p>A time-tracking and payroll platform that replaced a slow, manual biweekly process for a consulting and employee benefits brokerage.</p>
+            <ul class="chips">
+              <li>Supabase (PostgreSQL)</li><li>JavaScript</li><li>Python</li><li>VBA</li>
+            </ul>
+          </div>
+          <div>
+            <div class="project-kpis">
+              <div><strong>15 min</strong><span>per payroll run, down from 2–3 hours</span></div>
+              <div><strong>45+ hrs</strong><span>saved annually</span></div>
+              <div><strong>100%</strong><span>accuracy over 3 validated pay periods</span></div>
+            </div>
+            <h4>The problem</h4>
+            <p>Biweekly payroll for 15+ employees took 2–3 hours of manual work each cycle.</p>
+            <h4>What I built</h4>
+            <ul>
+              <li>Role-based access so each user sees only what they should</li>
+              <li>Audit-trail approvals for every change</li>
+              <li>Locked pay periods to prevent edits after close</li>
+              <li>Python and VBA discrepancy checks to catch errors before payroll is run</li>
+            </ul>
+          </div>
+        </article>
+
+        <article id="ops" class="card project">
+          <div class="meta">
+            <span class="tag">Business Intelligence</span>
+            <h2>Operations Intelligence System</h2>
+            <p>One source of truth for operational data at TEB &amp; HR, with standardized KPIs used by staff and leadership.</p>
+            <ul class="chips">
+              <li>PostgreSQL</li><li>Python</li><li>Power BI</li>
+            </ul>
+          </div>
+          <div>
+            <div class="project-kpis">
+              <div><strong>15+</strong><span>data sources integrated</span></div>
+              <div><strong>1,500+</strong><span>records across 6 modules</span></div>
+              <div><strong>10+</strong><span>employees using it, including leadership</span></div>
+            </div>
+            <h4>Approach</h4>
+            <ul>
+              <li>Combined 15+ separate data sources into a PostgreSQL database</li>
+              <li>Organized the data into six modules with standardized KPI definitions</li>
+              <li>Built Power BI reporting on top so leadership could make decisions from the same numbers</li>
+            </ul>
+            <details class="more">
+              <summary>Related: forecasting &amp; AI automation</summary>
+              <div>Alongside this system I built forecasting and logistic regression models in Python, SQL, and Excel for enrollment, retention, and 250+ monthly chatbot interactions, which supported an 88% year-over-year enrollment increase. I also deployed AI agents and Microsoft Copilot in 4+ workflows to automate data testing, cleaning, and reporting.</div>
+            </details>
+          </div>
+        </article>
+
+        <article id="fma" class="card project">
+          <div class="meta">
+            <span class="tag">Finance · Forecasting</span>
+            <h2>FMA Budget &amp; Cash Flow Model</h2>
+            <p>Budget tracking and cash flow forecasting for the Financial Management Association, where I serve as VP of Finance.</p>
+            <ul class="chips">
+              <li>Excel</li><li>Power BI</li><li>Python</li>
+            </ul>
+          </div>
+          <div>
+            <div class="project-kpis">
+              <div><strong>$4,500</strong><span>annual budget managed</span></div>
+              <div><strong>$600</strong><span>shortfall flagged before it happened</span></div>
+              <div><strong>70%+</strong><span>faster monthly close</span></div>
+            </div>
+            <h4>Approach</h4>
+            <ul>
+              <li>Tracked budget vs. actual in Power BI for an 82-member chapter</li>
+              <li>Forecast cash flow in Excel, flagging a projected $600 conference shortfall and directing fund reallocation</li>
+              <li>Automated expense validation in Python, cutting monthly close time by more than 70%</li>
+            </ul>
+          </div>
+        </article>
+
+        <div class="cta" style="margin-top:3rem">
+          <div>
+            <h2>Want the full picture?</h2>
+            <p>My resume covers my education, work history, and leadership roles.</p>
+          </div>
+          <a class="btn btn-primary" href="resume.html">View resume →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p style="margin:0">© 2026 Roberto A. Alcoverde Arriola · El Paso, TX</p>
+      <ul class="footer-links">
+        <li><a href="mailto:alcoverdearriola@gmail.com">alcoverdearriola@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/robertoalcoverde" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a class="back-top" href="#top">↑ Back to top</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
